@@ -1,0 +1,18 @@
+При выполнении работы были внесены следующие улучшения
+
+Файл index.html.
+1. Заменен аватар <img class="center animated rollIn" src="img/ava.png" alt="avatar"> на <img class="center animated rollIn" src="img/ava-images.png" alt="avatar">
+
+
+
+Файл mac.html.
+1. Изменён фавикон на вкладке "Терминал MacOS" <link rel="shortcut icon" href="../img/fav.ico" type="image/x-icon"> - стало <link rel="shortcut icon" href="../img/ghost_4955525.png" type="image/x-icon">
+
+
+Файл git.html.
+1. Так как в оригинальном файле git.html представленные команды дублируют описания команд из mac.html, то добавлены некоторые команды, непосредственно касающиеся Git:
+Раздел: Основные команды Git
+а) git init
+б) git clone
+в) git add [файл]
+г) git commit -m [сообщение]
